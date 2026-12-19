@@ -1,0 +1,111 @@
+{
+  "generated": "sample",
+  "sources": 0,
+  "source_names": [
+    "(built from your own writeups via: privesc_brain.py parse)"
+  ],
+  "techniques": {
+    "kernel": [
+      "Linux"
+    ],
+    "sudo_gtfo": [
+      "Linux",
+      "windows&AD"
+    ],
+    "root_cron": [
+      "Linux"
+    ],
+    "tar_wildcard": [
+      "Linux/Windows"
+    ],
+    "suid": [
+      "Linux",
+      "windows&AD"
+    ],
+    "capabilities": [
+      "Linux"
+    ],
+    "zip_crack": [
+      "Linux/Windows"
+    ],
+    "git_creds": [
+      "Linux"
+    ],
+    "ssh_key": [
+      "Linux",
+      "windows&AD"
+    ],
+    "jdwp": [
+      "Linux/Windows"
+    ],
+    "snmp_creds": [
+      "Linux/Windows"
+    ],
+    "potato": [
+      "windows&AD"
+    ],
+    "sebackup": [
+      "windows&AD"
+    ],
+    "svc_binary": [
+      "Linux/Windows"
+    ],
+    "dll_hijack": [
+      "Linux/Windows"
+    ],
+    "sam_system": [
+      "windows&AD"
+    ],
+    "mimikatz": [
+      "windows&AD"
+    ],
+    "laps": [
+      "Linux/Windows"
+    ],
+    "putty": [
+      "Linux/Windows"
+    ],
+    "psreadline": [
+      "Linux/Windows"
+    ],
+    "keepass": [
+      "Linux/Windows"
+    ],
+    "gpo": [
+      "windows&AD"
+    ],
+    "semanage": [
+      "Linux/Windows"
+    ],
+    "bin_hash": [
+      "Linux/Windows"
+    ],
+    "aie": [
+      "Linux/Windows"
+    ],
+    "kerberoast": [
+      "windows&AD"
+    ],
+    "xp_cmdshell": [
+      "windows&AD"
+    ],
+    "bloodhound": [
+      "windows&AD"
+    ],
+    "dcsync": [
+      "windows&AD"
+    ],
+    "adcs": [
+      "windows&AD"
+    ],
+    "rbcd": [
+      "windows&AD"
+    ],
+    "hash_spray": [
+      "windows&AD"
+    ],
+    "gpp": [
+      "Linux/Windows"
+    ]
+  }
+}

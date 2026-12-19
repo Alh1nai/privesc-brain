@@ -1,0 +1,5 @@
+writeups/
+privesc_ledger.json
+privesc_brain_report.md
+__pycache__/
+*.pyc
